@@ -8,6 +8,8 @@ This runbook will help you handle issues related to the host maintenance common 
 4) migration failed due to xen tools old version 
 5) when to use Live-Migration
 
+
+==========
  1) DISK REPLACEMENT ISSUE 
 
 For disk replacement issues: 
