@@ -9,7 +9,7 @@ This runbook will help you handle issues related to the host maintenance common 
 5) when to use Live-Migration
 
 
-==============================
+
  1) DISK REPLACEMENT ISSUE 
 ==============================
 
@@ -176,7 +176,7 @@ Drive-ID Progress% Status Estimated Time Left
 
 f) if the rebuild status is succeeded , reinable the resource allocation and close the ticket 
 
-====================
+
 2) BBU ISSUES
 ====================
 
@@ -267,7 +267,7 @@ Usually the reload takes about 5-6 hours to complete, if it takes more than that
 Please As we're a low in capacity in most of the regions we need to push a bit and engage with DC to help us out when the reload get stuck. Don't leave the reload process hanging for days/weeks, ask for help if you need, please.
 Don't close the ticket if the work is not done yet.
 
-============================
+
 3) Cloud Host Bonding Issue
 ============================
 
