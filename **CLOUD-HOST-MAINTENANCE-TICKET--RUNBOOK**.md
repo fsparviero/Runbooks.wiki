@@ -9,8 +9,9 @@ This runbook will help you handle issues related to the host maintenance common 
 5) when to use Live-Migration
 
 
-==========
+==============================
  1) DISK REPLACEMENT ISSUE 
+==============================
 
 For disk replacement issues: 
 
@@ -175,8 +176,9 @@ Drive-ID Progress% Status Estimated Time Left
 
 f) if the rebuild status is succeeded , reinable the resource allocation and close the ticket 
 
-
+====================
 2) BBU ISSUES
+====================
 
 a)  Connect to the host using ssh connection using the root user
 b)  check the disk/volume with the command: 
