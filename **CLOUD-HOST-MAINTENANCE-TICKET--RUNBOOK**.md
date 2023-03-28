@@ -203,9 +203,11 @@ with the CVPM02 failed therefore there is the need to substitute the bbu
 Procedure: 
 
 a) schedule an host evacuation
-b) once the host has bee evacuated send the host to the hardware team 
-c) once the bbu has been fixed and the tickat has been reassinged to you , 
-d) Connect to the host using ssh connection using the root user
+b) Check hardware age, and if it is more than 6 years old please reclaim the host after the scheduled evacuation
+
+c) If the host is less than 6 years old, once the host has bee evacuated send the host to the hardware team 
+d) once the bbu has been fixed and the tickat has been reassinged to you , 
+e) Connect to the host using ssh connection using the root user
 
 e) check the disk/volume with the command: 
 
@@ -259,11 +261,46 @@ it means that everything is ok and you may proceed to reload the host
 
 before closing the ticket.
 
+Usually the reload takes about 5-6 hours to complete, if it takes more than that, either you can start some [troubleshooting](https://ibm-cloudplatform.slack.com/archives/C01HDJC3J7K/p1621770397007400) or send the ticket to DC to check it and once finished ask them to send back to cloud maintenance queue under your name.
+Please As we're a low in capacity in most of the regions we need to push a bit and engage with DC to help us out when the reload get stuck. Don't leave the reload process hanging for days/weeks, ask for help if you need, please.
+Don't close the ticket if the work is not done yet.
 
 
 3) BOND issue
 
-to be completed 
+Procedure: 
+
+a) disable the host for guest allocation
+
+b) scheduled evacuation
+
+c) once the host has been evacuated, please run manually the host reload (by running the host reload the alerts and notification related to the host will be disabled automatically)
+
+
+e) it is going to take several hours to complete the reload. 
+
+Usually the reload takes about 5-6 hours to complete, if it takes more than that, either you can start some [troubleshooting](https://ibm-cloudplatform.slack.com/archives/C01HDJC3J7K/p1621770397007400) or send the ticket to DC to check it and once finished ask them to send back to cloud maintenance queue under your name.
+Please As we're a low in capacity in most of the regions we need to push a bit and engage with DC to help us out when the reload get stuck. Don't leave the reload process hanging for days/weeks, ask for help if you need, please.
+Don't close the ticket if the work is not done yet.
+
+once the reload has been completed please check the version of the O.S. (Hypervisor) after reload 
+it should be  xen server 8.2.1
+
+
+
+f) If reload  failed ,please send the ticket --> to the hw - dc  team 
+
+
+g) once the reload is complete the network settings should be ok. 
+In order to verify this , please run a check using ims  of eth0/eth1/eth2/eth3  the network settings through ims.
+ 
+--> if everything is ok you can  close the ticket and please re-enable resource access 
+
+
+--> if one of these is not connected you need to escalate the issue to the HW team (datacenter) and copy and paste ALL the output of the result of the test to the escalation ticket. 
+
+
+
 
 4) migration failed due to xen tools old version 
 
