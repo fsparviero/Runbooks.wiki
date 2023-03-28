@@ -209,7 +209,7 @@ c) If the host is less than 6 years old, once the host has bee evacuated send th
 d) once the bbu has been fixed and the tickat has been reassinged to you , 
 e) Connect to the host using ssh connection using the root user
 
-e) check the disk/volume with the command: 
+f) check the disk/volume with the command: 
 
 /opt/MegaRAID/storcli/storcli64 /c0 show all
 
@@ -232,11 +232,11 @@ CVPM02 Failed 30C - 2014/09/18
 disable the resource allocation from the IMS portal and schedule an host evacuation. 
 
 
-f) once the evacuation has been approved (normally it would take 15 days) check if the host has been evacuated successfully
+g) once the evacuation has been approved (normally it would take 15 days) check if the host has been evacuated successfully
 
-g) If the host has been evacuated successfully and there are no VSI on it, send the ticket to the hw team for BBU substution and tell the hw team to send back the ticket to you.
+h) If the host has been evacuated successfully and there are no VSI on it, send the ticket to the hw team for BBU substitution and tell the hw team to send back the ticket to you.
 
-h) once the BBU has been substituted you should received back the ticket.
+i) once the BBU has been substituted you should received back the ticket.
 
 at this point connect to the host with a root user and run the following command: 
 
@@ -265,8 +265,9 @@ Usually the reload takes about 5-6 hours to complete, if it takes more than that
 Please As we're a low in capacity in most of the regions we need to push a bit and engage with DC to help us out when the reload get stuck. Don't leave the reload process hanging for days/weeks, ask for help if you need, please.
 Don't close the ticket if the work is not done yet.
 
-
-3) BOND issue
+============================
+3) Cloud Host Bonding Issue
+============================
 
 Procedure: 
 
