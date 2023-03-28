@@ -177,8 +177,10 @@ Drive-ID Progress% Status Estimated Time Left
 
 f) if the rebuild status is succeeded , reinable the resource allocation and close the ticket 
 
+====================
 
 2) BBU ISSUES
+
 ====================
 
 a)  Connect to the host using ssh connection using the root user
